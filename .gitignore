@@ -19,3 +19,4 @@ data/database/
 *.sqlite3
 
 AGENTS.md
+.aider*
