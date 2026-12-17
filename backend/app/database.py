@@ -5,6 +5,7 @@ from sqlalchemy.ext.declarative import declarative_base
 from sqlalchemy import event
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.dialects.sqlite import insert
+from backend.app.models import Keyword  # Import Keyword here
 
 Base = declarative_base()
 
