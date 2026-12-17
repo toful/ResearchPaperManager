@@ -244,3 +244,24 @@ Each task should include tests and be validated before proceeding.
 
 * **Cristòfol Daudén Esmel** - [toful](https://github.com/toful)
 
+## Backend Execution Instructions
+
+1. Create a virtual environment:
+    ```bash
+    python3 -m venv .venv
+    source .venv/bin/activate
+    ```
+
+2. Install dependencies:
+    ```bash
+    python -m pip install -r backend/requirements.txt
+    ```
+
+3. Run the backend:
+    ```bash
+    uvicorn backend.app.main:app --reload --host 127.0.0.1 --port 8000
+    ```
+
+4. Access the API documentation:
+    - http://127.0.0.1:8000/docs
+    - http://127.0.0.1:8000/api/health
