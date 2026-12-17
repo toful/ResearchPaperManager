@@ -110,7 +110,7 @@ Commands below assume Linux and are run from the repository root unless stated o
 ### 1. Clone or enter the project
 
 ```bash
-git clone <repository-url> github.com/toful/ResearchPaperManager
+git clone github.com/toful/ResearchPaperManager
 cd ResearchPaperManager
 ```
 
