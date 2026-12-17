@@ -3,6 +3,8 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from dotenv import load_dotenv
 import logging
+from backend.app.database import get_engine, get_session
+from backend.app.models import Base
 
 # Load environment variables
 load_dotenv()
@@ -26,3 +28,7 @@ app.add_middleware(
 @app.get("/api/health")
 async def health():
     return {"status": "ok", "application": "Research Paper Manager"}
+
+# Initialize database
+engine = get_engine()
+Base.metadata.create_all(engine)
